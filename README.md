@@ -1,8 +1,9 @@
-# ✈️ FlightOps AI – Frontend
+# ✈️ FlightOps AI – frontend 
+# FlightOps AI – Frontend
 
-A modern and responsive frontend for the FlightOps AI Decision Support Platform, designed to help airline operations teams monitor flights, analyze operational data, and make intelligent decisions using Artificial Intelligence.
+A modern, responsive frontend for the **FlightOps AI Decision Support Platform**, designed for airline operations teams to monitor flight operations, review operational data, and support decision-making through AI-assisted workflows.
 
-Built with React.js, vite, and Tailwind CSS, this application provides a professional Operations Control Center (OCC) dashboard with a clean, enterprise-grade user experience.
+Built with **React.js, Vite, and Tailwind CSS**, the application provides an enterprise-style **Operations Control Center (OCC)** interface with modular components for flight monitoring, fleet status, weather information, airport status, NOTAM analysis, operational alerts, reporting, and AI operations.
 
 
 
@@ -39,6 +40,32 @@ Built with React.js, vite, and Tailwind CSS, this application provides a profess
 | Lucide React | Icons |
 | CSS3 | Additional Styling |
 
+## 🏗️ System Architecture
+
+The FlightOps frontend follows a component-based React architecture and communicates with the Flask backend through REST APIs.
+
+```text
+                 Flight Operations User
+                          │
+                          ▼
+                  React.js Frontend
+                          │
+          ┌───────────────┼────────────────┐
+          │               │                │
+          ▼               ▼                ▼
+      Dashboard       Flight Ops       AI Operations
+          │               │                │
+          └───────────────┼────────────────┘
+                          │
+                     Axios / REST
+                          │
+                          ▼
+                   Flask REST API
+                          │
+             ┌────────────┼────────────┐
+             ▼            ▼            ▼
+          Database      OFP/NOTAM    AI Services
+                         Processing
 
 ## 📁 Project Structure
 
@@ -119,16 +146,19 @@ Authentication flow:
 
 
 
-#🔗 Backend Integration
+markdown
 
-The frontend connects to a Flask REST API.
+## 🔗 Backend Integration
 
-Main authentication endpoints:
+The frontend communicates with a Flask REST API using HTTP/JSON requests.
+
+### Authentication Endpoints
 
 ```http
+
 POST /api/auth/register
+
 POST /api/auth/login
-```
 
 Future endpoints include:
 
@@ -173,49 +203,71 @@ text
 http://localhost:5173
 ```
 
+to:
 
-
-## 📈 Future Enhancements
-
-Planned features include:
-
-- PDF OFP Upload
-- ICAO NOTAM Parser
-- Interactive Flight Map
-- AI Decision Engine
-- Weather API Integration
-- Route Conflict Detection
-- Flight Delay Prediction
-- Fuel Optimization
-- Operational Risk Scoring
-- Live Flight Tracking
-- Role-Based Access Control
-- PostgreSQL Production Database
-- Deployment to Vercel and Render
-
----
+```markdown
 
 ## 📌 Project Status
 
-Current Status:
+### Completed
 
-- ✅ Frontend architecture completed
-- ✅ Responsive dashboard completed
-- ✅ Navigation system implemented
-- ✅ Login interface completed
-- ✅ Backend authentication integration in progress
+- Frontend architecture
 
-Upcoming Milestones:
+- Responsive OCC dashboard
 
-- Connect frontend login to Flask backend
-- JWT authentication
-- OFP Parser
-- NOTAM Parser
+- Navigation system
+
+- Login interface
+
+- Dashboard component structure
+
+- Weather panel
+
+- Fleet status monitoring
+
+- Airport status panel
+
+- Flight statistics
+
+- Recent operational alerts
+
+- AI Operations workspace UI
+
+- Reports interface
+
+- Settings interface
+
+### In Progress
+
+- Frontend/backend authentication integration
+
+### Planned
+
+- OFP Parser integration
+
+- ICAO NOTAM Parser integration
+
 - AI Decision Engine
-- Flight Map
-- Reports
-- Deployment
 
+- Interactive Flight Map
+
+- Weather API integration
+
+- Route Conflict Detection
+
+- Flight Delay Prediction
+
+- Fuel Optimization
+
+- Operational Risk Scoring
+
+- Live Flight Tracking
+
+- Role-Based Access Control
+
+- Production database integration
+
+- Cloud deployment
 
  👩‍💻 Author
 
